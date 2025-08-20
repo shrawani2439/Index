@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GameZone - Epic Adventure</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background: #0c0c0c;
+      color: #fff;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(90deg, #ff0066, #6600ff);
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      letter-spacing: 2px;
+    }
+
+    nav {
+      margin-top: 10px;
+    }
+
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffcc00;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    #hero {
+      text-align: center;
+      padding: 100px 20px;
+      background: url('https://images.unsplash.com/photo-1606813907877-04fa6a6d6a3b') center/cover no-repeat;
+      border-radius: 10px;
+    }
+
+    #hero h2 {
+      font-size: 3rem;
+      color: #ffcc00;
+      text-shadow: 2px 2px 6px #000;
+    }
+
+    #hero p {
+      font-size: 1.2rem;
+      margin: 20px 0;
+      color: #fff;
+      text-shadow: 1px 1px 5px #000;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 25px;
+      background: #ff0066;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 8px;
+      font-size: 1.1rem;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #ffcc00;
+      color: #000;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 40px;
+    }
+
+    .card {
+      background: #1a1a1a;
+      padding: 20px;
+      border-radius: 12px;
+      text-align: center;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      background: #222;
+    }
+
+    .gallery {
+      display: flex;
+      gap: 15px;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin-top: 30px;
+    }
+
+    .gallery img {
+      width: 300px;
+      border-radius: 10px;
+      transition: 0.3s;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    footer {
+      background: #111;
+      text-align: center;
+      padding: 20px;
+      margin-top: 50px;
+      font-size: 0.9rem;
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🎮 GameZone</h1>
+    <nav>
+      <a href="#hero">Home</a>
+      <a href="#about">About</a>
+      <a href="#features">Features</a>
+      <a href="#gallery">Gallery</a>
+    </nav>
+  </header>
+
+  <section id="hero">
+    <h2>Epic Adventure Awaits!</h2>
+    <p>Join the battle and explore mysterious worlds in our latest action-packed game.</p>
+    <a href="#" class="btn">Play Now</a>
+  </section>
+
+  <section id="about">
+    <h2>About The Game</h2>
+    <p>
+      Epic Adventure is a fast-paced action game where you explore fantasy worlds, 
+      fight powerful enemies, and unlock hidden treasures. With immersive gameplay 
+      and stunning visuals, it’s a game you won’t put down.
+    </p>
+  </section>
+
+  <section id="features">
+    <h2>Game Features</h2>
+    <div class="features">
+      <div class="card">
+        <h3>⚔️ Action Combat</h3>
+        <p>Experience thrilling real-time battles with special powers.</p>
+      </div>
+      <div class="card">
+        <h3>🌍 Open World</h3>
+        <p>Explore huge maps filled with secrets and challenges.</p>
+      </div>
+      <div class="card">
+        <h3>👥 Multiplayer</h3>
+        <p>Team up with friends and conquer quests together.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <h2>Game Gallery</h2>
+    <div class="gallery">
+      <img src="https://images.unsplash.com/photo-1606813907877-04fa6a6d6a3b" alt="Screenshot 1">
+      <img src="https://images.unsplash.com/photo-1611605698323-5e6f0c87eb61" alt="Screenshot 2">
+      <img src="https://images.unsplash.com/photo-1612197526897-2e9fcf94a16a" alt="Screenshot 3">
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 GameZone. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
